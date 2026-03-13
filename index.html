@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookshelf Management System</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+   <div class="container">
+    <h1>Book management System</h1>
+
+    <div class="section1">
+        <h2> Add New Books</h2>
+        <input type="text" id="bookInput" placeholder="Enter your book title">
+        <button class="addfront-btn" onclick="addFront()">Add to the Front</button>
+        <button class="addend-btn" onclick="addEnd()">Add to the End</button>
+    </div>
+
+    <div class="section2">
+        <h2>Remove Books</h2>
+        <button class="removefront-btn" onclick="removeFront()">Remove from Front</button>
+        <button class="removeend-btn" onclick="removeEnd()">Remove from End</button>
+    </div>
+
+    <div class="section3">
+        <h2>Current Book Shelf</h2>
+        <div id="currentShelf"></div>
+    </div>
+   </div>
+</body>
+</html>
